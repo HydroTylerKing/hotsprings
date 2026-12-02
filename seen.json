@@ -118,5 +118,53 @@
   "title": "Geothermal bathhouse retreat, 13-353 Kamaili Rd, Pahoa HI (10 ac)",
   "price": "$1,500,000",
   "first_seen": "2026-11-18"
+ },
+ {
+  "url": "https://www.landsearch.com/properties/521-campbell-hot-springs-rd-sierraville-ca-96126/4740313",
+  "spring_index": 205,
+  "spring_name": "Campbell Hot Springs",
+  "title": "Sierra Hot Springs resort, 521 Campbell Hot Springs Rd, Sierraville CA (685 ac)",
+  "price": "$14,500,000",
+  "first_seen": "2026-12-01"
+ },
+ {
+  "url": "https://www.crexi.com/properties/2328637/idaho-132-degree-geothermal-property-with-additional-building-lots",
+  "spring_index": 616,
+  "spring_name": "Givens Hot Springs",
+  "title": "132F artesian geothermal property next to Givens Hot Springs, 11487 ID-78, Melba ID (5.2 ac)",
+  "price": "$999,000",
+  "first_seen": "2026-12-01"
+ },
+ {
+  "url": "https://www.landsearch.com/properties/1105-e-4796-n-buhl-id-83316/4613668",
+  "spring_index": 552,
+  "spring_name": "Banbury Hot Spring",
+  "title": "1105 E 4796 N, Buhl ID, ~130F artesian geothermal water (2.93 ac)",
+  "price": "$325,000",
+  "first_seen": "2026-12-01"
+ },
+ {
+  "url": "https://www.weichert.com/121071388",
+  "spring_index": 122,
+  "spring_name": "Castle Hot Springs",
+  "title": "5102 N Castle Hot Springs Rd, Morristown AZ, hot-water well ~1 mi N of resort (393 ac)",
+  "price": "$4,450,000",
+  "first_seen": "2026-12-01"
+ },
+ {
+  "url": "https://www.coldwellbanker.com/ca/greenville/185-hot-springs-rd/lid-P00800000GboBBIeyHDcHoAjlaJQ2Zs3ZERdCgd5",
+  "spring_index": 274,
+  "spring_name": "Indian Valley Hot Springs",
+  "title": "185 Hot Springs Rd, Greenville CA, part of former Indian Valley Hot Springs resort (8.07 ac)",
+  "price": "$1,700,000",
+  "first_seen": "2026-12-01"
+ },
+ {
+  "url": "https://www.rew.ca/properties/5959-23-highway-revelstoke-bc",
+  "spring_index": 6076,
+  "spring_name": "Halcyon Hot Springs",
+  "title": "5959 Hwy 23 (Nakusp/Revelstoke) BC, hot-water licence from Halcyon source (~0.5 ac)",
+  "price": "CA$300,000",
+  "first_seen": "2026-12-01"
  }
 ]
