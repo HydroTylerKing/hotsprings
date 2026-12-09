@@ -166,5 +166,53 @@
   "title": "5959 Hwy 23 (Nakusp/Revelstoke) BC, hot-water licence from Halcyon source (~0.5 ac)",
   "price": "CA$300,000",
   "first_seen": "2026-12-01"
+ },
+ {
+  "url": "https://www.landsearch.com/properties/95-auburn-forest-rd-auburn-wy-83111/5161309",
+  "spring_index": 1535,
+  "spring_name": "Auburn Hot Springs",
+  "title": "95 Auburn Forest Rd, Auburn WY, hot-well soaking pool, 3 parcels (75 ac)",
+  "price": "$5,795,000",
+  "first_seen": "2026-12-08"
+ },
+ {
+  "url": "https://www.crexi.com/properties/1929012/wyoming-79-auburn-forest-rd",
+  "spring_index": 1535,
+  "spring_name": "Auburn Hot Springs",
+  "title": "79 Auburn Forest Rd, Auburn WY, home with hot-water springs/artesian wells (20 ac)",
+  "price": "$1,849,000",
+  "first_seen": "2026-12-08"
+ },
+ {
+  "url": "https://www.landsearch.com/properties/juntura-or-97910/5336073",
+  "spring_index": 1241,
+  "spring_name": "Beulah Hot Springs",
+  "title": "Ironside Castle Rock Ranch, Juntura OR, private hot spring near Beulah Reservoir (31,191 ac)",
+  "price": "$29,700,000",
+  "first_seen": "2026-12-08"
+ },
+ {
+  "url": "https://hotspringsforsale.com/idaho/garden-valley-geothermal-greenhouses-hot-springs-resort/",
+  "spring_index": 762,
+  "spring_name": "Warm Springs Creek Hot Springs",
+  "title": "126 Warm Springs Rd, Garden Valley ID, 175F geothermal water rights (3.5 ac)",
+  "price": "$2,590,000",
+  "first_seen": "2026-12-08"
+ },
+ {
+  "url": "https://hotspringsforsale.com/idaho/geo-water-rights-garden-valley/",
+  "spring_index": 762,
+  "spring_name": "Warm Springs Creek Hot Springs",
+  "title": "126 Warm Springs Rd, Garden Valley ID, earlier smaller offering (2.64 ac)",
+  "price": "$1,200,000",
+  "first_seen": "2026-12-08"
+ },
+ {
+  "url": "https://hotspringsforsale.com/california/feather-river-hot-springs-twain-ca/",
+  "spring_index": 371,
+  "spring_name": "Spring (Twain, 99F)",
+  "title": "Feather River Hot Springs, 29186 Hwy 70, Twain CA (11.47 ac)",
+  "price": "$2,500,000",
+  "first_seen": "2026-12-08"
  }
 ]
