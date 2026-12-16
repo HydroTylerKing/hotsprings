@@ -214,5 +214,37 @@
   "title": "Feather River Hot Springs, 29186 Hwy 70, Twain CA (11.47 ac)",
   "price": "$2,500,000",
   "first_seen": "2026-12-08"
+ },
+ {
+  "url": "https://www.lakehouse.com/4799-a-b-river-rd-buhl-idaho-83316-p6832447.html",
+  "spring_index": 552,
+  "spring_name": "Banbury Hot Spring",
+  "title": "Geothermal ranch, 4799 A & B River Rd, Buhl ID (77.06 ac)",
+  "price": "$5,800,000",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "url": "https://hotspringsforsale.com/new-mexico/massive-compound-hot-springs-in-nm/",
+  "spring_index": 5610,
+  "spring_name": "14S.04W.04.412 PONCE DE LEON Spring",
+  "title": "517 Austin St compound with hot mineral water grotto, Truth or Consequences NM",
+  "price": "$1,150,000",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "url": "https://farmandranch.com/property/geothermal-land",
+  "spring_index": 1790,
+  "spring_name": "Benmac Hot Springs",
+  "title": "Geothermal land on Hwy 299 about 5 mi E of Cedarville CA, 160F well (49 ac)",
+  "price": "$795,000",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "url": "https://www.nevadarealestategroup.com/property/000-secret-springs-gerlach-nv-89412-240008879/",
+  "spring_index": 994,
+  "spring_name": "Fly Ranch (Wards) Hot Springs",
+  "title": "Secret Springs, 97F spring north of Gerlach NV (320 ac)",
+  "price": "$1,875,000",
+  "first_seen": "2026-12-15"
  }
 ]
